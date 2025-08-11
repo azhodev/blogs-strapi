@@ -15,9 +15,15 @@
     "title": {
       "type": "string"
     },
+    "date": {
+      "type": "date"
+    },
     "description": {
       "type": "text",
       "maxLength": 80
+    },
+    "body": {
+      "type": "blocks"
     },
     "slug": {
       "type": "uid",
@@ -27,7 +33,11 @@
       "type": "media",
       "multiple": false,
       "required": false,
-      "allowedTypes": ["images", "files", "videos"]
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos"
+      ]
     },
     "author": {
       "type": "relation",
@@ -43,7 +53,12 @@
     },
     "blocks": {
       "type": "dynamiczone",
-      "components": ["shared.media", "shared.quote", "shared.rich-text", "shared.slider"]
+      "components": [
+        "shared.media",
+        "shared.quote",
+        "shared.rich-text",
+        "shared.slider"
+      ]
     }
   }
 }
